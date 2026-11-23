@@ -450,10 +450,11 @@ Key hyperparameters: `dpo_beta=2000`, `sft_weight=0`, `lr=1e-6`, logit-normal ti
 If you find SciForma useful, please cite:
 
 ```bibtex
-@article{luo2026sciforma,
+@inproceedings{luo2026sciforma,
   title={SciForma: Structure-Faithful Generation of Scientific Diagrams},
   author={Luo, Yuxuan and Zhang, Peng and Zhang, Xinjie and Guo, Xun and Lian, Zhouhui and Lu, Yan},
-  journal={arXiv preprint arXiv:2607.18091},
+  booktitle={Proceedings of the SIGGRAPH Asia 2026 Conference Papers},
+  pages={1--12},
   year={2026}
 }
 ```
